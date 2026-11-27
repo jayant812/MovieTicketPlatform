@@ -1,0 +1,22 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieTicket.Domain", "src\MovieTicket.Domain\MovieTicket.Domain.csproj", "{F909F502-48BF-4D0A-8CE2-D8CD251F778F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieTicket.Contracts", "src\MovieTicket.Contracts\MovieTicket.Contracts.csproj", "{58D94405-9C4E-4D9B-905C-ABEDBDF66F27}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieTicket.Application", "src\MovieTicket.Application\MovieTicket.Application.csproj", "{53343C6B-6CA3-4B5D-A26F-9DB850C4BE9A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieTicket.Infrastructure", "src\MovieTicket.Infrastructure\MovieTicket.Infrastructure.csproj", "{07B5C154-086B-4085-8EA4-DCF5F0DB81B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieTicket.API", "src\MovieTicket.API\MovieTicket.API.csproj", "{DD86DB41-F86F-4891-A484-D68BA591382B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieTicket.Admin", "src\MovieTicket.Admin\MovieTicket.Admin.csproj", "{53C46BFE-59C9-4BC3-A4F5-49FD36E45328}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+EndGlobal
